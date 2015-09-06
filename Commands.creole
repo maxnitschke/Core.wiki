@@ -1,5 +1,5 @@
 **Note:**
-* If you want to give a player all ticket permissions, you can just give him **core.ticket** instead of adding every single one (works with PEX and other commands like core.warp).
+* If you want to give a player all ticket permissions, you can just give him **core.ticket** instead of adding every single one (works with PEX and other commands like /warp would be just core.warp).
 
 * If a permission contains **-unlimited** at the end it means that this allows the player to ignore a limit. Example: the core.tempban-unlimited permission allows the player to ignore the tempban time limit specified in Core's config file.
 
