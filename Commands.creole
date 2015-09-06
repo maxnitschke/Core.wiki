@@ -1,6 +1,56 @@
-|=Heading Col 1 |=Heading Col 2
-|Cell 1.1  <asdasd>     |Cell 1.2
-|Cell 2.1       |Cell 2.2
-
-|=Heading Col 1                        |= Heading Col 2
-|Cell 1.1 line one \\ Cell 1.1 line two | Cell 1.2
+|=Command                        |= Permissions
+| Cell 1.1 line one \\ Cell 1.1 line two | Cell 1.2
+| /kick <player> [reason]
+/tempban <player> <time> <unit> <reason>
+/ban <player> <reason>
+/banlist check <player>
+/banlist list [keyword]
+/banlist rollback <sender> <time> <unit>
+/unban <player>
+/mute <player> <time> <unit> [reason]
+/unmute <player>
+/tp <player> [target]
+/tphere <player]
+/tpa <player>
+/tpahere <player>
+/tpaccept <player>
+/tpdeny <player>
+/tpdeath [player] (Waiting for sponge implementation to add PlayerDeathEvent.)
+/ticket create <message>
+/ticket view <id>
+/ticket list [player]
+/ticket tp <id>
+/ticket comment <id> <message>
+/ticket assign <id> <player>
+/ticket priority <id> <priority>
+/ticket <open|close> <id>
+/ticket clear
+/home [name]
+/home set [name]
+/home delete [name]
+/home list [keyword]
+/warp <name>
+/warp create <name>
+/warp remove <name>
+/warp list [keyword]
+/warp info <name>
+/warp public <name>
+/warp private <name>
+/warp invite <name>
+/warp uninvite <name>
+/spawn [name]
+/spawn create [name] (Using "default" if no name is specified. Players will respawn at spawn "default" if they die.)
+/spawn remove [name]
+/spawn list [keyword]
+/time <day|night|sunrise|sunset>
+/weather <sun|rain>
+/heal [player]
+/feed [player]
+/kill [player]
+/afk
+/list
+/msg <player> <message>
+/r <msg>
+/broadcast <message>
+/ping
+/memory
