@@ -43,7 +43,7 @@
 | /spawn remove [name] | core.spawn.remove
 | /spawn list [keyword] | core.spawn.list
 | /time <day,night,sunrise,sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
-| /weather <sun|rain> | core.weather.sun \\ core.weather.rain
+| /weather <sun,rain> | core.weather.sun \\ core.weather.rain
 | /heal [player] | core.heal \\ core.heal-others
 | /feed [player] | core.feed \\ core.feed-others
 | /kill [player] | core.kill \\ core.kill-others
