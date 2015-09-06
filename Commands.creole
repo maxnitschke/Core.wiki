@@ -1,3 +1,4 @@
+**Note:** 
 
 |=Command                        |=Permission(s)
 | /kick <player> [reason] | core.kick
