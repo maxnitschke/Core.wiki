@@ -1,6 +1,5 @@
 |=Command                        |= Permissions
-| Cell 1.1 line one \\ Cell 1.1 line two | Cell 1.2
-| /kick <player> [reason]
+| /kick <player> [reason] | core.kick
 | /tempban <player> <time> <unit> <reason>
 | /ban <player> <reason>
 | /banlist check <player>
