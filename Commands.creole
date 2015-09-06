@@ -8,6 +8,7 @@
 | /unban <player>
 | /mute <player> <time> <unit> [reason]
 | /unmute <player>
+
 | /tp <player> [target]
 | /tphere <player]
 | /tpa <player>
