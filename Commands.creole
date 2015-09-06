@@ -14,7 +14,7 @@
 | /tpahere <player> | core.tpahere
 | /tpaccept <player> | core.tpaccept
 | /tpdeny <player> | core.tpdeny
-| /tpdeath [player] | core.tpdeath | core.tpdeath-others **(allows player to teleport to other player deaths)**
+| /tpdeath [player] | core.tpdeath, core.tpdeath-others **(allows player to teleport to other player deaths)**
 
 | /ticket create <message>
 | /ticket view <id>
