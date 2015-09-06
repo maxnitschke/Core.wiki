@@ -1,13 +1,13 @@
 |=Command                        |= Permissions
 | /kick <player> [reason] | core.kick
-| /tempban <player> <time> <unit> <reason> | core.tempban \\ core.tempban-unlimited
-| /ban <player> <reason>
-| /banlist check <player>
-| /banlist list [keyword]
-| /banlist rollback <sender> <time> <unit>
-| /unban <player>
-| /mute <player> <time> <unit> [reason]
-| /unmute <player>
+| /tempban <player> <time> <unit> <reason> | core.tempban \\ core.tempban-unlimited (ignores time limit specified in config)
+| /ban <player> <reason> | core.ban
+| /banlist check <player> | core.banlist.check
+| /banlist list [keyword] |  core.banlist.list
+| /banlist rollback <sender> <time> <unit> | core.banlist.rollback
+| /unban <player> | core.unban
+| /mute <player> <time> <unit> [reason] | core.mute \\ core.mute-unlimited (ignores time limit specified in config)
+| /unmute <player> | core.unmute
 
 | /tp <player> [target]
 | /tphere <player]
