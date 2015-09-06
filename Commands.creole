@@ -6,9 +6,8 @@
 | /banlist list [keyword] |  core.banlist.list
 | /banlist rollback <sender> <time> <unit> | core.banlist.rollback
 | /unban <player> | core.unban
-| /mute <player> <time> <unit> [reason] | core.mute \\ core.mute-unlimited (allows player to ignores time limit specified in config)
+| /mute <player> <time> <unit> [reason] | core.mute \\ core.mute-unlimited (allows player to ignore time limit specified in config)
 | /unmute <player> | core.unmute
-
 | /tp <player> [target]
 | /tphere <player]
 | /tpa <player>
@@ -16,6 +15,7 @@
 | /tpaccept <player>
 | /tpdeny <player>
 | /tpdeath [player] (Waiting for sponge implementation to add PlayerDeathEvent.)
+
 | /ticket create <message>
 | /ticket view <id>
 | /ticket list [player]
