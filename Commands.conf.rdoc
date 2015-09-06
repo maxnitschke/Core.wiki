@@ -1,0 +1,35 @@
+This is how the latest *Commands.conf* file looks by default:
+
+    enabled {
+       afk=false
+        ban=true
+        banlist=true
+        broadcast=true
+        feed=true
+        heal=true
+        home=true
+        kick=true
+        kill=true
+        list=true
+        memory=true
+        msg=true
+        mute=true
+        ping=true
+        reply=true
+        spawn=true
+        tempban=true
+        ticket=true
+        time=true
+        tp=true
+        tpa=true
+        tpaccept=true
+        tpahere=true
+        tpdeath=true
+        tpdeny=true
+        tphere=true
+        unban=true
+        unmute=true
+        warp=true
+        weather=true
+    }
+    version=1
