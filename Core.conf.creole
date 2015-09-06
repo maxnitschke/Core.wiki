@@ -1,6 +1,6 @@
 This is how the latest Core.conf file looks by default.
 
-afk {
+[quote]afk {
     "ENABLE_SYSTEM"=true
     "KICK_AFTER"=300
     "KICK_ENABLE"=false
@@ -22,5 +22,4 @@ mysql {
     use=false
     username=root
 }
-version=5
-
+version=5[/quote]
