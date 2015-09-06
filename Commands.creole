@@ -14,9 +14,8 @@
 | /tpahere <player> | core.tpahere
 | /tpaccept <player> | core.tpaccept
 | /tpdeny <player> | core.tpdeny
-| /tpdeath [player] | core.tpdeath, core.tpdeath-others **(allows player to teleport to other player deaths)**
-
-| /ticket create <message>
+| /tpdeath [player] | core.tpdeath \\ core.tpdeath-others **(allows player to teleport to other player deaths)**
+| /ticket create <message> | core.ticket.create.<1-100> **Example: core.ticket.create.4 - allows player to own 4 open tickets at once **
 | /ticket view <id>
 | /ticket list [player]
 | /ticket tp <id>
@@ -25,6 +24,7 @@
 | /ticket priority <id> <priority>
 | /ticket <open|close> <id>
 | /ticket clear
+
 | /home [name]
 | /home set [name]
 | /home delete [name]
