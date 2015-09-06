@@ -1,0 +1,1 @@
+[Installing & Upgrading](https://github.com/CreepsterLGC/Core/wiki/Installing-&-Updating)
