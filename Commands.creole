@@ -53,3 +53,7 @@
 /broadcast <message>
 /ping
 /memory
+
+|=Heading Col 1 |=Heading Col 2
+|Cell 1.1       |Cell 1.2
+|Cell 2.1       |Cell 2.2
