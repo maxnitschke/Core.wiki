@@ -25,37 +25,32 @@
 | /ticket open <id> | core.ticket.open \\ core.ticket.open-assigned \\ core.ticket.open-others
 | /ticket close <id> | core.ticket.close \\ core.ticket.close-assigned \\ core.ticket.close-others
 | /ticket clear | core.ticket.clear
-
-| /home [name]
-| /home set [name]
-| /home delete [name]
-| /home list [keyword]
-| /warp <name>
-| /warp create <name>
-| /warp remove <name>
-| /warp list [keyword]
-| /warp info <name>
-| /warp public <name>
-| /warp private <name>
-| /warp invite <name>
-| /warp uninvite <name>
-| /spawn [name]
-| /spawn create [name] (Using "default" if no name is specified. Players will respawn at spawn "default" if | they die.)
-| /spawn remove [name]
-| /spawn list [keyword]
-| /time <day|night|sunrise|sunset>
-| /weather <sun|rain>
-| /heal [player]
-| /feed [player]
-| /kill [player]
-| /afk
-| /list
-/msg <player> <message>
-/r <msg>
-/broadcast <message>
-/ping
-/memory
-
-|=Heading Col 1 |=Heading Col 2
-| /Cell 1.1       |Cell 1.2
-| /Cell 2.1       |Cell 2.2
+| /home [name] | core.home.teleport
+| /home set [name] | core.home.set.<1-100> \\ core.home.set-unlimited
+| /home delete [name] | core.home.delete
+| /home list [keyword] | core.home.list
+| /warp <name> | core.warp.teleport
+| /warp create <name> | core.warp.create.<1-100> \\ core.warp.create-unlimited
+| /warp remove <name> | core.warp.remove \\ core.warp.remove-others
+| /warp list [keyword] | core.warp.list
+| /warp info <name> | core.warp.info \\ core.warp.info-others
+| /warp public <name> | core.warp.public \\ core.warp.public-others
+| /warp private <name> | core.warp.private \\ core.warp.private-others
+| /warp invite <name> | core.warp.invite \\ core.warp.invite-others
+| /warp uninvite <name> | core.warp.uninvite \\ core.warp.uninvite-others
+| /spawn [name] | core.spawn.teleport
+| /spawn create [name] | core.spawn.create
+| /spawn remove [name] | core.spawn.remove
+| /spawn list [keyword] | core.spawn.list
+| /time <day,night,sunrise,sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
+| /weather <sun|rain> | core.weather.sun \\ core.weather.rain
+| /heal [player] | core.heal \\ core.heal-others
+| /feed [player] | core.feed \\ core.feed-others
+| /kill [player] | core.kill \\ core.kill-others
+| /afk | core.afk
+| /list | core.list
+| /msg <player> <message> | core.msg
+| /r <msg> | core.msg
+| /broadcast <message> | core.broadcast
+| /ping | core.ping
+| /memory | core.memory
