@@ -1,8 +1,7 @@
 This is how the latest Core.conf file looks by default.
 
->afk {
- 
->   "ENABLE_SYSTEM"=true
+afk {
+    "ENABLE_SYSTEM"=true
     "KICK_AFTER"=300
     "KICK_ENABLE"=false
     "TIMER_IN_SECONDS"=180
