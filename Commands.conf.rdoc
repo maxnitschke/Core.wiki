@@ -1,7 +1,7 @@
 This is how the latest *Commands.conf* file looks by default:
 
     enabled {
-       afk=false
+        afk=false
         ban=true
         banlist=true
         broadcast=true
