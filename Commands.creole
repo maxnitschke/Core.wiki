@@ -1,6 +1,6 @@
 |=Command                        |= Permissions
 | /kick <player> [reason] | core.kick
-| /tempban <player> <time> <unit> <reason> | core.tempban \\ core.tempban-unlimited (allows player to ignore time limit specified in config)
+| /tempban <player> <time> <unit> <reason> | core.tempban \\ core.tempban-unlimited **(allows player to ignore time limit specified in config)**
 | /ban <player> <reason> | core.ban
 | /banlist check <player> | core.banlist.check
 | /banlist list [keyword] |  core.banlist.list
