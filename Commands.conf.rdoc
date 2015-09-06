@@ -1,4 +1,4 @@
-This is how the latest *Commands.conf* file looks by default:
+If you want to disable any command, just turn the variable of the certain command you want to disable to false. This is how the latest *Commands.conf* file looks by default:
 
     enabled {
         afk=false
