@@ -18,12 +18,13 @@
 | /ticket create <message> | core.ticket.create.<1-100> **(example: core.ticket.create.4 allows player to own 4 open tickets at once)**
 | /ticket view <id> | core.ticket.view \\ core.ticket.view-assigned **(allows player to view tickets he's assigned to)** \\ core.ticket.view-others **(allows player to view all tickets)**
 | /ticket list [player] | core.ticket.list
-| /ticket tp <id> | core.ticket.tp \\ core.tp-assigned **(allows player to teleport to tickets he's assigned to)** \\ core.ticket.tp-others **(allows player to teleport to all tickets)**
-| /ticket comment <id> <message>
-| /ticket assign <id> <player>
-| /ticket priority <id> <priority>
-| /ticket <open|close> <id>
-| /ticket clear
+| /ticket tp <id> | core.ticket.tp \\ core.ticket.tp-assigned **(allows player to teleport to tickets he's assigned to)** \\ core.ticket.tp-others **(allows player to teleport to all tickets)**
+| /ticket comment <id> <message> | core.ticket.comment \\ core.ticket.comment-assigned **(allows player to comment on tickets he's assigned to)** \\ core.ticket.comment-others **(allows player to comment on all tickets)**
+| /ticket assign <id> <player> | core.ticket.assign \\ core.ticket.assign-assigned **(allows player to assign tickets he's assigned to)** \\ core.ticket.assign-others **(allows player to assign any ticket)**
+| /ticket priority <id> <priority> | core.ticket.priority \\ core.ticket.priority-assigned **(allows player to change priority of tickets he's assigned to)** \\ core.ticket.priority-others **(allows player to change priority of all tickets)**
+| /ticket open <id> | core.ticket.open \\ core.ticket.open-assigned **(allows player to reopen tickets he's assigned to)** \\ core.ticket.open-others **(allows player to open any ticket)**
+| /ticket close <id> | core.ticket.close \\ core.ticket.close-assigned **(allows player to close tickets he's assigned to)** \\ core.ticket.close-others **(allows player to close any ticket)**
+| /ticket clear | core.ticket.clear
 
 | /home [name]
 | /home set [name]
