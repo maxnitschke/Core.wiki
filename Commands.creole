@@ -15,7 +15,7 @@
 | /tpaccept <player> | core.tpaccept
 | /tpdeny <player> | core.tpdeny
 | /tpdeath [player] | core.tpdeath \\ core.tpdeath-others
-| /ticket create <message> | core.ticket.create.<1-100>
+| /ticket create <message> | core.ticket.create.<1-100> \\ core.ticket.create-unlimited
 | /ticket view <id> | core.ticket.view \\ core.ticket.view-assigned \\ core.ticket.view-others
 | /ticket list [player] | core.ticket.list
 | /ticket tp <id> | core.ticket.tp \\ core.ticket.tp-assigned \\ core.ticket.tp-others
