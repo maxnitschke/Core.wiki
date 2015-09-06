@@ -1,5 +1,5 @@
 **Note:**
-* asd
+* If you want to give a player all ticket permissions, you can just give him **core.ticket** (works with PEX).
 
 |=Command                        |=Permission(s)
 | /kick <player> [reason] | core.kick
