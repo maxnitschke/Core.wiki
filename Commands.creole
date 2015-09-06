@@ -1,5 +1,5 @@
-|=Command                        |= Permissions |
-| /kick <player> [reason] | core.kick |
+|=Command                        |= Permissions
+| /kick <player> [reason] | core.kick
 | /tempban <player> <time> <unit> <reason>
 | /ban <player> <reason>
 | /banlist check <player>
