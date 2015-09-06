@@ -1,6 +1,8 @@
 **Note:**
 * If you want to give a player all ticket permissions, you can just give him **core.ticket** instead of adding every single one (works with PEX and other commands like /warp would be just core.warp).
 
+* If a permission contains **.<1-100>** at the end it means that you have to assign a number to that permission. Example: core.home.set.1 would allow the player to set 1 home while core.home.set.4 would allow the player to set 4 homes.
+
 * If a permission contains **-unlimited** at the end it means that this allows the player to ignore a limit. Example: the core.tempban-unlimited permission allows the player to ignore the tempban time limit specified in Core's config file.
 
 * If a permission contains **-assigned** at the end it means that this allows the player to execute the command on tickets which are assigned to him. The -assigned tag is currently only used at Core's ticket system.
