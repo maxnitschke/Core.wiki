@@ -40,7 +40,7 @@
 | /home set [name] | core.home.set.<1-100> \\ core.home.set-unlimited
 | /home delete [name] | core.home.delete
 | /home list [keyword] | core.home.list
-| /warp <name> | core.warp.teleport
+| /warp <name> | core.warp.teleport \\ core.warp.teleport-invited \\ core.warp.teleport-unlimited
 | /warp create <name> | core.warp.create.<1-100> \\ core.warp.create-unlimited
 | /warp remove <name> | core.warp.remove \\ core.warp.remove-others
 | /warp list [keyword] | core.warp.list
