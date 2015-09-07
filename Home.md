@@ -6,6 +6,7 @@ Welcome to [Core's](https://github.com/CreepsterLGC/Core) wiki! You'll find all 
 3. [Commands & Permissions](https://github.com/CreepsterLGC/Core/wiki/Commands-&-Permissions)
 4. [File: Core.conf](https://github.com/CreepsterLGC/Core/wiki/Core.conf)
 5. [File: Commands.conf](https://github.com/CreepsterLGC/Core/wiki/Commands.conf)
+6. [File: Messages.conf](https://github.com/CreepsterLGC/Core/wiki/Messages.conf)
 
 ***
 ###Bugs & Issues
