@@ -58,7 +58,7 @@
 | /heal [player] | core.heal \\ core.heal-others
 | /feed [player] | core.feed \\ core.feed-others
 | /kill [player] | core.kill \\ core.kill-others
-| /force <player> <command> | core.force
+| /force <player> <command> | core.force \\ core.force.except \\ core.force.override
 | /powertool [command] | core.powertool
 | /afk | core.afk \\ core.afk.kick.except
 | /list | core.list
