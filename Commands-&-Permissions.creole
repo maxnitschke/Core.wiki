@@ -58,6 +58,7 @@
 | /heal [player] | core.heal \\ core.heal-others
 | /feed [player] | core.feed \\ core.feed-others
 | /kill [player] | core.kill \\ core.kill-others
+| /kill [player] | core.kill \\ core.kill-others
 | /afk | core.afk
 | /list | core.list
 | /msg <player> <message> | core.msg
