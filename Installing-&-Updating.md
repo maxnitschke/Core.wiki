@@ -1,4 +1,4 @@
-First you have to download the latest version of Core: [Download](creep.codes/downloads/Core.jar)
+First you have to download the latest version of Core: [Download](https://creep.codes/downloads/Core.jar)
 
 If you want to update Core, you have to remove or override the old Core.jar file which has to be updated. Now just put the downloaded .jar file in your server/mods folder and restart your server.
 
