@@ -6,6 +6,7 @@ In this file you can disable any command by setting its variable to false. This 
         banlist=true
         broadcast=true
         feed=true
+        force=true
         heal=true
         home=true
         kick=true
@@ -15,6 +16,7 @@ In this file you can disable any command by setting its variable to false. This 
         msg=true
         mute=true
         ping=true
+        powertool=true
         reply=true
         spawn=true
         tempban=true
