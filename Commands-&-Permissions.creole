@@ -60,7 +60,7 @@
 | /kill [player] | core.kill \\ core.kill-others
 | /force <player> <command> | core.force
 | /powertool [command] | core.powertool
-| /afk | core.afk
+| /afk | core.afk \\ core.afk.kick.except
 | /list | core.list
 | /msg <player> <message> | core.msg
 | /r <msg> | core.msg
