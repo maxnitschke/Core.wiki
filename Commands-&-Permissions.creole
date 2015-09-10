@@ -64,10 +64,14 @@
 | /kill [player] | core.kill \\ core.kill-others
 | /force <player> <command> | core.force \\ core.force.except \\ core.force.override
 | /powertool [command] | core.powertool
+| /butcher | core.butcher
 | /afk | core.afk \\ core.afk.kick.except
 | /list | core.list
 | /msg <player> <message> | core.msg
 | /r <msg> | core.msg
 | /broadcast <message> | core.broadcast
+| /mail send <player> <message> | core.mail.send
+| /mail read | core.mail.read
+| /mail clear | core.mail.clear
 | /ping | core.ping
 | /memory | core.memory
