@@ -5,6 +5,7 @@ In this file you can disable any command by setting its variable to false. This 
         ban=true
         banlist=true
         broadcast=true
+        butcher=true
         feed=true
         force=true
         heal=true
@@ -12,6 +13,7 @@ In this file you can disable any command by setting its variable to false. This 
         kick=true
         kill=true
         list=true
+        mail=true
         memory=true
         msg=true
         mute=true
@@ -35,4 +37,4 @@ In this file you can disable any command by setting its variable to false. This 
         warp=true
         weather=true
     }
-    version=4
+    version=5
