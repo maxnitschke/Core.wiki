@@ -41,6 +41,7 @@
 | /home set [name] | core.home.set.<1-100> \\ core.home.set-unlimited
 | /home delete [name] | core.home.delete
 | /home list [keyword] | core.home.list
+| /home move [name] | core.home.move
 | /warp <name> | core.warp.teleport \\ core.warp.teleport-invited \\ core.warp.teleport-unlimited
 | /warp create <name> | core.warp.create.<1-100> \\ core.warp.create-unlimited
 | /warp remove <name> | core.warp.remove \\ core.warp.remove-others
@@ -50,10 +51,12 @@
 | /warp private <name> | core.warp.private \\ core.warp.private-others
 | /warp invite <name> | core.warp.invite \\ core.warp.invite-others
 | /warp uninvite <name> | core.warp.uninvite \\ core.warp.uninvite-others
+| /warp move <name> | core.warp.move \\ core.warp.move-others
 | /spawn [name] | core.spawn.teleport
 | /spawn create [name] | core.spawn.create
 | /spawn remove [name] | core.spawn.remove
 | /spawn list [keyword] | core.spawn.list
+| /spawn move [name] | core.spawn.move
 | /time <day,night,sunrise,sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
 | /weather <sun,rain> | core.weather.sun \\ core.weather.rain
 | /heal [player] | core.heal \\ core.heal-others
