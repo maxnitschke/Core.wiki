@@ -29,6 +29,7 @@ In this file you can disable any command by setting its variable to false. This 
         tpdeath=true
         tpdeny=true
         tphere=true
+        tpswap=true
         unban=true
         unmute=true
         warp=true
