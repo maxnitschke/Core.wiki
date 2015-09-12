@@ -66,6 +66,7 @@
 | /powertool [command] | core.powertool
 | /butcher | core.butcher
 | /afk | core.afk \\ core.afk.kick.except
+| /onlinetime [player] | core.onlinetime
 | /list | core.list
 | /msg <player> <message> | core.msg
 | /r <msg> | core.msg
@@ -75,3 +76,4 @@
 | /mail clear | core.mail.clear
 | /ping | core.ping
 | /memory | core.memory
+| /core <database,version> | core.core.database \\ core.core.version
