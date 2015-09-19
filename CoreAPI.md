@@ -10,6 +10,6 @@ To use Core's API you first got to add Core.jar to your external jar files. The 
 	    	
 	    }
 
-Don't forget to make sure your plugin loads after Core by adding the following option:
+Don't forget to make sure your plugin loads after Core by adding the following option: **dependencies = "required-after:Core"**
 
-	@Plugin(id = "Example", name = "Example Plugin"**, dependencies = "required-after:Core"**)
+	@Plugin(id = "Example", name = "Example Plugin", dependencies = "required-after:Core")
