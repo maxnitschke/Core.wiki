@@ -11,6 +11,7 @@ In this file you can disable any command by setting its variable to false. This 
         fakeleave=true
         feed=true
         force=true
+        gamemode=true
         heal=true
         home=true
         kick=true
@@ -27,6 +28,7 @@ In this file you can disable any command by setting its variable to false. This 
         powertool=true
         realname=true
         reply=true
+        searchitem=true
         spawn=true
         tempban=true
         ticket=true
@@ -39,9 +41,11 @@ In this file you can disable any command by setting its variable to false. This 
         tpdeny=true
         tphere=true
         tpswap=true
+        tpworld=true
         unban=true
         unmute=true
         warp=true
         weather=true
+        world=true
     }
-    version=7
+    version=8
