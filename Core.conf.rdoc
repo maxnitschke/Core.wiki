@@ -8,6 +8,7 @@ This is how the latest *Core.conf* file looks by default:
     }
     chat {
         format="%prefix%player%suffix&8: &c"
+        NICK_PREFIX="&7*"
         use=true
     }
     limits {
@@ -27,4 +28,4 @@ This is how the latest *Core.conf* file looks by default:
         use=false
         username=root
     }
-    version=5
+    version=7
