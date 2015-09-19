@@ -7,6 +7,8 @@ In this file you can disable any command by setting its variable to false. This 
         broadcast=true
         butcher=true
         core=true
+        fakejoin=true
+        fakeleave=true
         feed=true
         force=true
         heal=true
@@ -16,11 +18,14 @@ In this file you can disable any command by setting its variable to false. This 
         list=true
         mail=true
         memory=true
+        money=true
         msg=true
         mute=true
+        nick=true
         onlinetime=true
         ping=true
         powertool=true
+        realname=true
         reply=true
         spawn=true
         tempban=true
