@@ -4,3 +4,4 @@
 4. [File: Core.conf](https://github.com/CreepsterLGC/Core/wiki/Core.conf)
 5. [File: Commands.conf](https://github.com/CreepsterLGC/Core/wiki/Commands.conf)
 6. [File: Messages.conf](https://github.com/CreepsterLGC/Core/wiki/Messages.conf)
+4. [File: API](https://github.com/CreepsterLGC/Core/wiki/API)
