@@ -1,4 +1,4 @@
-In order to use Core's API you first have to add the Core.jar file to your external .jar files. Then you got to grab an instance of the CoreAPI by adding this code:
+In order to use Core's API you first have to add the Core.jar file to your external .jar files. Then you got to grab an instance of the CoreAPI by adding the following code:
 
 	    @Listener
 	    public void onServerStarting(GameStartingServerEvent event) {
