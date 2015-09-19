@@ -27,6 +27,7 @@
 | /tpdeny <player> | core.tpdeny
 | /tpdeath [player] | core.tpdeath \\ core.tpdeath-others
 | /tpswap <player> [target] | core.tpswap
+| /tpworld <world> | core.tpworld
 | /ticket create <message> | core.ticket.create.<1-100> \\ core.ticket.create-unlimited
 | /ticket view <id> | core.ticket.view \\ core.ticket.view-assigned \\ core.ticket.view-others
 | /ticket list [player] | core.ticket.list
@@ -57,6 +58,9 @@
 | /spawn remove [name] | core.spawn.remove
 | /spawn list [keyword] | core.spawn.list
 | /spawn move [name] | core.spawn.move
+| /world create <name> <environment> <gamemode> | core.world.create
+| /world remove <name> | core.world.remove
+| /world list | core.world.list
 | /time <day/night/sunrise/sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
 | /weather <sun/rain> | core.weather.sun \\ core.weather.rain
 | /heal [player] | core.heal \\ core.heal-others
@@ -70,9 +74,11 @@
 | /money set <player> <amount> | core.money.set
 | /force <player> <command> | core.force \\ core.force.except \\ core.force.override
 | /powertool [command] | core.powertool
+| /searchitem <item> | core.searchitem
 | /butcher | core.butcher
 | /afk | core.afk \\ core.afk.kick.except
 | /onlinetime [player] | core.onlinetime
+| /gm <gamemode> [player] | core.gamemode \\ core.gamemode-others
 | /list | core.list
 | /nick [player] <nick/clear> | core.nick \\ core.nick-others \\ core.nick-color
 | /realname <player> | core.realname
