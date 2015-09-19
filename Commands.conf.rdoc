@@ -44,4 +44,4 @@ In this file you can disable any command by setting its variable to false. This 
         warp=true
         weather=true
     }
-    version=6
+    version=7
