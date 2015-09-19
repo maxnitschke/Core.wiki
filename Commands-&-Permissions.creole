@@ -86,4 +86,4 @@
 | /mail clear | core.mail.clear
 | /ping | core.ping
 | /memory | core.memory
-| /core <database,version> | core.core.database \\ core.core.version
+| /core <database/version> | core.core.database \\ core.core.version
