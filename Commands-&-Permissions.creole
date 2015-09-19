@@ -68,9 +68,13 @@
 | /afk | core.afk \\ core.afk.kick.except
 | /onlinetime [player] | core.onlinetime
 | /list | core.list
+| /nick [player] <nick|clear> | core.nick \\ core.nick-others \\ core.nick-color
+| /realname <player> | core.realname
 | /msg <player> <message> | core.msg
 | /r <msg> | core.msg
 | /broadcast <message> | core.broadcast
+| /fakejoin [name] | core.fakejoin
+| /fakeleave [name] | core.fakeleave
 | /mail send <player> <message> | core.mail.send
 | /mail read | core.mail.read
 | /mail clear | core.mail.clear
