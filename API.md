@@ -3,7 +3,7 @@ In order to use Core's API you first have to add the Core.jar file to your exter
 	    @Listener
 	    public void onServerStarting(GameStartingServerEvent event) {
 	    	
-                CoreAPI api;
+            CoreAPI api;
 
 	    	Optional<CoreAPI> optional = game.getServiceManager().provide(CoreAPI.class);
 	    	if(optional.isPresent()) api = optional.get();
