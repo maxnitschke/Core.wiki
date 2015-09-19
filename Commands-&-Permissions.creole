@@ -57,8 +57,8 @@
 | /spawn remove [name] | core.spawn.remove
 | /spawn list [keyword] | core.spawn.list
 | /spawn move [name] | core.spawn.move
-| /time <day,night,sunrise,sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
-| /weather <sun,rain> | core.weather.sun \\ core.weather.rain
+| /time <day/night/sunrise/sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
+| /weather <sun/rain> | core.weather.sun \\ core.weather.rain
 | /heal [player] | core.heal \\ core.heal-others
 | /feed [player] | core.feed \\ core.feed-others
 | /kill [player] | core.kill \\ core.kill-others
@@ -74,7 +74,7 @@
 | /afk | core.afk \\ core.afk.kick.except
 | /onlinetime [player] | core.onlinetime
 | /list | core.list
-| /nick [player] <nick|clear> | core.nick \\ core.nick-others \\ core.nick-color
+| /nick [player] <nick/clear> | core.nick \\ core.nick-others \\ core.nick-color
 | /realname <player> | core.realname
 | /msg <player> <message> | core.msg
 | /r <msg> | core.msg
