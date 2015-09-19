@@ -11,4 +11,5 @@ In order to use Core's API you first have to add the Core.jar file to your exter
 	    }
 
 Don't forget to add Core as a depency: **dependencies = "required-after:Core"**
+
 	@Plugin(id = "APITest", name = "APITest Plugin", dependencies = "required-after:Core")
