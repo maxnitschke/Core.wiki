@@ -20,6 +20,7 @@ In this file you can disable any command by setting its variable to false. This 
         mail=true
         memory=true
         money=true
+        motd=true
         msg=true
         mute=true
         nick=true
@@ -28,7 +29,9 @@ In this file you can disable any command by setting its variable to false. This 
         powertool=true
         realname=true
         reply=true
+        rules=true
         searchitem=true
+        seen=true
         spawn=true
         tempban=true
         ticket=true
@@ -40,12 +43,14 @@ In this file you can disable any command by setting its variable to false. This 
         tpdeath=true
         tpdeny=true
         tphere=true
+        tppos=true
         tpswap=true
         tpworld=true
         unban=true
         unmute=true
         warp=true
         weather=true
+        whois=true
         world=true
     }
-    version=8
+    version=10
