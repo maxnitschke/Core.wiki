@@ -78,7 +78,11 @@
 | /searchitem <item> | core.searchitem
 | /butcher | core.butcher
 | /afk | core.afk \\ core.afk.kick.except
+| /motd | core.motd
+| /rules | core.rules
 | /onlinetime [player] | core.onlinetime
+| /whois <player> | core.whois \\ core.whois-ip
+| /seen <player> | core.seen
 | /gm <gamemode> [player] | core.gamemode \\ core.gamemode-others
 | /list | core.list
 | /nick [player] <nick/clear> | core.nick \\ core.nick-others \\ core.nick-color
