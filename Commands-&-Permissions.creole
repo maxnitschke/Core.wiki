@@ -19,13 +19,14 @@
 | /unban <player> | core.unban
 | /mute <player> <time> <unit> [reason] | core.mute \\ core.mute-unlimited
 | /unmute <player> | core.unmute
-| /tp <player> [target] | core.tp
+| /tp <player> [target] | core.tp \\ core.tp-others
 | /tphere <player] | core.tphere
 | /tpa <player> | core.tpa
 | /tpahere <player> | core.tpahere
 | /tpaccept <player> | core.tpaccept
 | /tpdeny <player> | core.tpdeny
 | /tpdeath [player] | core.tpdeath \\ core.tpdeath-others
+| /tppos [player] <x> <y> <z> | core.tppos \\ core.tppos-others
 | /tpswap <player> [target] | core.tpswap
 | /tpworld <world> | core.tpworld
 | /ticket create <message> | core.ticket.create.<1-100> \\ core.ticket.create-unlimited
