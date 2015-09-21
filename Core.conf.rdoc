@@ -7,8 +7,8 @@ This is how the latest *Core.conf* file looks by default:
         "TIMER_IN_SECONDS"=180
     }
     chat {
+        "NICK_PREFIX"="&7*"
         format="%prefix%player%suffix&8: &c"
-        NICK_PREFIX="&7*"
         use=true
     }
     limits {
