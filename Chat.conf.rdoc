@@ -1,0 +1,51 @@
+This is how the latest *Chat.conf* file looks by default:
+
+    channels {
+    global {
+        format="%cprefix%prefix&7%player%suffix%csuffix&8: &7%message"
+        name="&6Global"
+        prefix="&8[&6G&8] "
+        range=global
+        suffix=""
+        trigger=g
+    }
+    help {
+        format="%cprefix%prefix&7%player%suffix%csuffix&8: &a%message"
+        name="&2Help"
+        prefix="&7[&2Help&7] "
+        range=global
+        suffix=""
+        trigger=h
+    }
+    local {
+        format="%cprefix%prefix&7%player%suffix%csuffix&8: &f%message"
+        name="&eLocal"
+        prefix="&7[&eLocal&7] "
+        range="100"
+        suffix=""
+        trigger=l
+    }
+    staff {
+        format="%cprefix%prefix&7%player%suffix%csuffix&8: &b%message"
+        name="&3Staff"
+        prefix="&7[&3Staff&7] "
+        range=global
+        suffix=""
+        trigger=s
+    }
+    world {
+        format="&8[&e%world&8] %prefix&7%player%suffix&8: &7%message"
+        name="&eWorld"
+        prefix=""
+        range=world
+        suffix=""
+        trigger=w
+    }
+    chat {
+        channels=true
+        defaultchannel=global
+        defaultformat="%prefix%player%suffix&8: &f%message"
+        nickprefix="&7*"
+        use=true
+    }
+    version=1
