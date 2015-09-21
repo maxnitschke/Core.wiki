@@ -62,6 +62,11 @@
 | /world create <name> <environment> <gamemode> | core.world.create
 | /world remove <name> | core.world.remove
 | /world list | core.world.list
+| /channel <channel> <message> | core.channel.speak.<channel>
+| /channel join <channel> | core.channel.join.<channel>
+| /channel leave <channel> | core.channel.leave.<channel>
+| /channel info <channel> | core.channel.info.<channel>
+| /channel list | core.channel.list
 | /time <day/night/sunrise/sunset> | core.time.day \\ core.time.night \\ core.time.sunrise \\ core.time.sunset
 | /weather <sun/rain> | core.weather.sun \\ core.weather.rain
 | /heal [player] | core.heal \\ core.heal-others
