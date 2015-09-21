@@ -28,4 +28,4 @@ This is how the latest *Core.conf* file looks by default:
         use=false
         username=root
     }
-    version=7
+    version=9
