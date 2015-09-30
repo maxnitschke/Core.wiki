@@ -1,4 +1,4 @@
-This is how the latest *Messages.conf* file looks by default:
+This is how the latest *messages.conf* file looks by default:
 
     events {
         firstjoin {
