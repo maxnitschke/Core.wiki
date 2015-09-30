@@ -4,12 +4,12 @@ Welcome to [Core's](https://github.com/CreepsterLGC/Core) wiki! You'll find all 
 1. [Index](https://github.com/CreepsterLGC/Core/wiki)
 2. [Installing & Updating](https://github.com/CreepsterLGC/Core/wiki/Installing-&-Updating)
 3. [Commands & Permissions](https://github.com/CreepsterLGC/Core/wiki/Commands-&-Permissions)
-4. [File: Core.conf](https://github.com/CreepsterLGC/Core/wiki/Core.conf)
-5. [File: Chat.conf](https://github.com/CreepsterLGC/Core/wiki/Chat.conf)
-6. [File: Commands.conf](https://github.com/CreepsterLGC/Core/wiki/Commands.conf)
-7. [File: Messages.conf](https://github.com/CreepsterLGC/Core/wiki/Messages.conf)
-8. [File: Motd.conf](https://github.com/CreepsterLGC/Core/wiki/Motd.conf)
-9. [File: Rules.conf](https://github.com/CreepsterLGC/Core/wiki/Rules.conf)
+4. [File: core.conf](https://github.com/CreepsterLGC/Core/wiki/Core.conf)
+5. [File: chat.conf](https://github.com/CreepsterLGC/Core/wiki/Chat.conf)
+6. [File: commands.conf](https://github.com/CreepsterLGC/Core/wiki/Commands.conf)
+7. [File: messages.conf](https://github.com/CreepsterLGC/Core/wiki/Messages.conf)
+8. [File: motd.conf](https://github.com/CreepsterLGC/Core/wiki/Motd.conf)
+9. [File: rules.conf](https://github.com/CreepsterLGC/Core/wiki/Rules.conf)
 10. [API](https://github.com/CreepsterLGC/Core/wiki/API)
 
 ***
