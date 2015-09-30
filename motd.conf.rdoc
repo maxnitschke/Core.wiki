@@ -1,4 +1,4 @@
-This is how the latest *Motd.conf* file looks by default:
+This is how the latest *motd.conf* file looks by default:
 
     "SHOW_ON_JOIN"=true
     message=[
