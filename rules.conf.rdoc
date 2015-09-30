@@ -1,4 +1,4 @@
-This is how the latest *Rules.conf* file looks by default:
+This is how the latest *rules.conf* file looks by default:
 
     message=[
         "&c- Respect others.",
