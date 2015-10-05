@@ -62,6 +62,7 @@
 | /world create <name> <environment> <gamemode> | core.world.create
 | /world remove <name> | core.world.remove
 | /world list | core.world.list
+| /world edit <world> <setting> <value> | core.world.edit.<world>.<setting>
 | /channel <channel> <message> | core.channel.speak.<channel>
 | /channel join <channel> | core.channel.join.<channel>
 | /channel leave <channel> | core.channel.leave.<channel>
@@ -81,6 +82,7 @@
 | /force <player> <command> | core.force \\ core.force.except \\ core.force.override
 | /powertool [command] | core.powertool
 | /searchitem <item> | core.searchitem
+| /jump | core.jump
 | /butcher | core.butcher
 | /afk | core.afk \\ core.afk.kick.except
 | /motd | core.motd
