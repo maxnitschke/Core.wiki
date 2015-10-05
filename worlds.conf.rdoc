@@ -1,5 +1,5 @@
 This is how the latest *worlds.conf* file looks by default:
-(In this example there is just that one world called "test". By default you got a configuration for each world.)
+(In this example there is just that one world called "test". By default you have a configuration section for each world.)
 
     version=1
     worlds {
