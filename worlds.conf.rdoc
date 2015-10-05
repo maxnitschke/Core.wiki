@@ -1,0 +1,30 @@
+This is how the latest *worlds.conf* file looks by default:
+(In this example there is just that one world called "test". By default you got a configuration for each world.)
+
+    version=1
+    worlds {
+        test {
+            animals=true
+            border=0.0
+            border-damage=2.0
+            build=true
+            difficulty=easy
+            gamemode=survival
+            hunger=true
+            interact=true
+            invulnerability=false
+            monsters=true
+            private=false
+            pvp=true
+            spawn {
+                pitch=0
+                x=212.0
+                y=64.0
+                yaw=0
+                z=128.0
+            }
+            time=normal
+            weather=normal
+            whitelist=null
+        }
+    }
