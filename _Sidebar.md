@@ -1,7 +1,7 @@
 1. [Index](https://github.com/CreepsterLGC/Core/wiki)
 2. [Installing & Updating](https://github.com/CreepsterLGC/Core/wiki/Installing-&-Updating)
 3. [Commands & Permissions](https://github.com/CreepsterLGC/Core/wiki/Commands-&-Permissions)
-4. [Creating Zones] https://github.com/CreepsterLGC/Core/wiki/Creating-Zones
+4. [Creating Zones](https://github.com/CreepsterLGC/Core/wiki/Creating-Zones)
 5. [File: config.conf](https://github.com/CreepsterLGC/Core/wiki/config.conf)
 6. [File: chat.conf](https://github.com/CreepsterLGC/Core/wiki/chat.conf)
 7. [File: commands.conf](https://github.com/CreepsterLGC/Core/wiki/commands.conf)
