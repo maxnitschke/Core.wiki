@@ -1,4 +1,4 @@
-**Creating a Zone**
+**Creating a Zone:**
 
 In Core you select zones by using the **golden axe**.
 
@@ -12,7 +12,7 @@ To expand zones use the following command: {{{/selection expand <range> [directi
 
 Once you finished your selection feel free to type {{{/zone create <name>}}} to create the zone!
 
-**Modifying a Zone**
+**Modifying a Zone:**
 
 The 2 most important settings (build and interact) are set to false by default. This only allows members of the zone to build / interact. If you want to modify those or other settings you go with the following command:
 
@@ -20,7 +20,7 @@ The 2 most important settings (build and interact) are set to false by default. 
 
 You may always have a look at your zone after you're done by using: {{{/zone info <name>}}}
 
-**Settings**
+**Settings:**
 
 |=Setting                        |=Value
 | build | allow or deny
