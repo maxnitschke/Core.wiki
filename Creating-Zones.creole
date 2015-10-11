@@ -22,6 +22,6 @@ You may always have a look at your zone after you're done by using: {{{/zone inf
 
 **Settings**
 
-|=Command                        |=Permission(s)
-| /kick <player> [reason] | core.kick
-| /tempban <player> <time> <unit> <reason> | core.tempban \\ core.tempban-unlimited
+|=Setting                        |=Value
+| build | allow \\ deny
+| build | allow \\ deny
