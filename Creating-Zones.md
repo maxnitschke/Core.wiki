@@ -19,6 +19,6 @@ You may always have a look at your zone after you're done by using: `/zone info 
 
 ###Settings
 
-|=Setting |=Value
-| build | allow \\ deny
-| interact | allow \\ deny
+|=Command                        |=Permission(s)
+| /kick <player> [reason] | core.kick
+| /tempban <player> <time> <unit> <reason> | core.tempban \\ core.tempban-unlimited
