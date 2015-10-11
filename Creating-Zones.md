@@ -16,3 +16,9 @@ The 2 most important settings (build and interact) are set to false by default. 
 `/zone edit <zone> <setting> <value>`
 
 You may always have a look at your zone after you're done by using: `/zone info <name>`
+
+###Settings
+
+|=Setting                        |=Value
+| build | allow \\ deny
+| interact | allow \\ deny
