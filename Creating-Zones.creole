@@ -23,9 +23,10 @@ You may always have a look at your zone after you're done by using: {{{/zone inf
 **Settings**
 
 |=Setting                        |=Value
-| build | allow \\ deny
-| interact | allow \\ deny
-| pvp | allow \\ deny
-| build | allow \\ deny
-| build | allow \\ deny
-| build | allow \\ deny
+| build | allow or deny
+| interact | allow or deny
+| pvp | allow or deny
+| animals | allow or deny
+| monsters | allow or deny
+| hunger | allow or deny
+| invulnerability | allow or deny
