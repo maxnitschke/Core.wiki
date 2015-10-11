@@ -7,6 +7,10 @@ In Core you select zones by using the **golden axe**.
 * **Left-clicking** a block with the golden axe sets the **first point**.
 * **Right-clicking** a block with the golden axe sets the **second point**.
 
+Dont forget to grant players which should be able to select points the following permission:
+
+{{{core.selection.select}}}
+
 To expand zones use the following command: {{{/selection expand <range> [direction]}}}
 {{{/s e <range>}}} will expand the region {{{<range>}}} blocks the direction you look at.
 
