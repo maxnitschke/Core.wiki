@@ -52,5 +52,6 @@ In this file you can disable any command by setting its variable to false. This 
         weather=true
         whois=true
         world=true
+        zone=true
     }
-    version=10
+    version=13
