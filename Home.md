@@ -1,4 +1,4 @@
-Welcome to [Core's](https://github.com/CreepsterLGC/Core) wiki! You'll find all current pages below. If any questions couldn't be awnsered, don't hesitate to contact CreepsterLGC on GitHub, SpongePowered or just leave a comment at [Core's official thread](https://forums.spongepowered.org/t/core-v2-0-2b-kick-ban-mute-teleport-homes-warps-tickets-time-weather-and-much-more/9152).
+Welcome to [Core's](https://github.com/CreepsterLGC/Core) wiki! You'll find all current pages below. If any questions couldn't be awnsered, don't hesitate to contact CreepsterLGC on GitHub, SpongePowered or just leave a comment at [Core's official thread](https://forums.spongepowered.org/t/9152).
 ***
 ###Navigation
 1. [Index](https://github.com/CreepsterLGC/Core/wiki)
